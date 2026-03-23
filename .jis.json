@@ -1,0 +1,19 @@
+{
+  "jis_version": "1.0",
+  "jis_id": "jis:sha256:7ab92077f02ddbba",
+  "publisher": {
+    "name": "Humotica AI Lab",
+    "owner": "J. van de Meent",
+    "domain": "humotica.com"
+  },
+  "claim": {
+    "platform": "github",
+    "account": "jaspertvdm",
+    "repo": "tibet-triage"
+  },
+  "provenance": {
+    "created_by": "tibet-forge",
+    "protocol": "TIBET v1.0",
+    "note": "Portable identity \u2014 travels with the package"
+  }
+}
